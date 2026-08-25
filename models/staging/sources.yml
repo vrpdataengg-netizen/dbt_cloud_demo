@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: RAW_SCHEMA
+    database: DBT_CLOUD
+    schema: RAW_SCHEMA
+
+    tables:
+      - name: orders
